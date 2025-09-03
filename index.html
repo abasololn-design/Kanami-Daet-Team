@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kanami - Discover Your Perfect Lip Shade</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #FEE75E; /* A softer yellow background */
+            color: #333;
+        }
+        .container {
+            max-width: 1200px;
+            margin: auto;
+        }
+        .section-bg-yellow {
+            background-color: #FBEA80;
+        }
+    </style>
+</head>
+<body class="bg-yellow-100 text-yellow-950">
+
+    <!-- Header Section -->
+    <header class="bg-yellow-200 shadow-md">
+        <nav class="container mx-auto p-6 flex justify-between items-center">
+            <h1 class="text-3xl font-bold text-yellow-900">Kanami</h1>
+            <div class="space-x-4 hidden md:flex">
+                <a href="#about" class="hover:underline text-lg font-medium text-yellow-800">About Us</a>
+                <a href="#products" class="hover:underline text-lg font-medium text-yellow-800">Products</a>
+                <a href="#feedback" class="hover:underline text-lg font-medium text-yellow-800">Feedback</a>
+                <a href="#contact" class="hover:underline text-lg font-medium text-yellow-800">Contact</a>
+            </div>
+            <!-- Mobile Menu Toggle -->
+            <button id="mobile-menu-button" class="md:hidden text-yellow-800 focus:outline-none">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+            </button>
+        </nav>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-yellow-200 py-2 transition-all duration-300">
+            <a href="#about" class="block py-2 px-6 hover:bg-yellow-300 text-yellow-800 text-lg font-medium">About Us</a>
+            <a href="#products" class="block py-2 px-6 hover:bg-yellow-300 text-yellow-800 text-lg font-medium">Products</a>
+            <a href="#feedback" class="block py-2 px-6 hover:bg-yellow-300 text-yellow-800 text-lg font-medium">Feedback</a>
+            <a href="#contact" class="block py-2 px-6 hover:bg-yellow-300 text-yellow-800 text-lg font-medium">Contact</a>
+        </div>
+    </header>
+
+    <main class="py-12">
+
+        <!-- Main Offering Section -->
+        <section id="main-offering" class="container mx-auto p-6 text-center">
+            <div class="bg-yellow-500 rounded-xl p-8 shadow-lg">
+                <h2 class="text-4xl sm:text-5xl font-extrabold text-white mb-4 leading-tight">Vibrant Colors, Effortless Beauty.</h2>
+                <p class="text-lg sm:text-xl text-yellow-50 mb-8">Discover our signature collection of lip tints and mattes designed for long-lasting, comfortable wear. Kanami is where beauty meets simplicity.</p>
+                <!-- CTA Button -->
+                <a href="https://web.facebook.com/lainexyy/" class="inline-block px-8 py-4 bg-yellow-900 text-white font-bold text-lg rounded-full shadow-lg transform transition-transform duration-300 hover:scale-105">
+                    Messenger Us
+                </a>
+            </div>
+        </section>
+
+        <!-- About Us Section -->
+        <section id="about" class="container mx-auto p-6 my-12">
+            <div class="bg-yellow-50 section-bg-yellow rounded-xl p-8 shadow-md">
+                <h2 class="text-3xl font-bold mb-4">About Us</h2>
+                <p class="text-lg text-yellow-900 leading-relaxed">
+                    At Kanami, we believe in celebrating unique beauty through vibrant and high-quality lip products. Our mission is to provide you with comfortable, long-lasting formulas that enhance your natural glow. We are dedicated to using ethically sourced ingredients and creating products that you can feel good about. Our journey began with a passion for color and a commitment to quality, and we continue to innovate to bring you the best in lip cosmetics.
+                </p>
+            </div>
+        </section>
+
+        <!-- Sample Products Section (Liptint and Lipmatte) -->
+        <section id="products" class="container mx-auto p-6 my-12">
+            <h2 class="text-3xl font-bold text-center mb-8">Our Products</h2>
+
+            <!-- Liptint Section -->
+            <div class="bg-yellow-50 section-bg-yellow rounded-xl p-8 shadow-md mb-8">
+                <h3 class="text-2xl font-semibold text-center mb-6">Liptint Collection</h3>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <!-- Sample Product 1 -->
+                    <div class="bg-white rounded-lg p-6 text-center shadow-lg">
+                        <img src="https://i.imgur.com/kwnuP0a.jpeg" alt="Sexy Red Liptint" class="mx-auto rounded-lg mb-4">
+                        <p class="font-semibold text-lg">Sexy Red</p>
+                        <p class="text-sm text-gray-600">A classic, bold red tint for a confident look.</p>
+                    </div>
+                    <!-- Sample Product 2 -->
+                    <div class="bg-white rounded-lg p-6 text-center shadow-lg">
+                        <img src="https://i.imgur.com/MzkyWCS.jpeg" alt="Pink Latte Liptint" class="mx-auto rounded-lg mb-4">
+                        <p class="font-semibold text-lg">Pink Latte</p>
+                        <p class="text-sm text-gray-600">A soft, milky pink for a subtle, natural flush.</p>
+                    </div>
+                    <!-- Sample Product 3 -->
+                    <div class="bg-white rounded-lg p-6 text-center shadow-lg">
+                        <img src="https://i.imgur.com/05LRXTX.jpeg" alt="Golden Plum Liptint" class="mx-auto rounded-lg mb-4">
+                        <p class="font-semibold text-lg">Golden Plum</p>
+                        <p class="text-sm text-gray-600">A rich plum shade with a touch of shimmer.</p>
+                    </div>
+                     <!-- Sample Product 4 -->
+                     <div class="bg-white rounded-lg p-6 text-center shadow-lg">
+                        <img src="https://i.imgur.com/WF03kBZ.jpeg" alt="Blush Orange Liptint" class="mx-auto rounded-lg mb-4">
+                        <p class="font-semibold text-lg">Blush Orange</p>
+                        <p class="text-sm text-gray-600">A vibrant orange with a soft, peachy undertone.</p>
+                    </div>
+                     <!-- Sample Product 5 -->
+                     <div class="bg-white rounded-lg p-6 text-center shadow-lg">
+                        <img src="https://i.imgur.com/Bd2vEcR.jpeg" alt="Vamp Liptint" class="mx-auto rounded-lg mb-4">
+                        <p class="font-semibold text-lg">Vamp</p>
+                        <p class="text-sm text-gray-600">A deep, dramatic shade for a bold statement.</p>
+                    </div>
+                     <!-- Sample Product 6 -->
+                     <div class="bg-white rounded-lg p-6 text-center shadow-lg">
+                        <img src="https://i.imgur.com/fKQEpmE.jpeg" alt="Lovelies Liptint" class="mx-auto rounded-lg mb-4">
+                        <p class="font-semibold text-lg">Lovelies</p>
+                        <p class="text-sm text-gray-600">A sweet, charming pink for a lovely everyday look.</p>
+                    </div>
+                     <!-- Sample Product 7 -->
+                     <div class="bg-white rounded-lg p-6 text-center shadow-lg">
+                        <img src="https://i.imgur.com/obv7PVX.jpeg" alt="Red Lips Liptint" class="mx-auto rounded-lg mb-4">
+                        <p class="font-semibold text-lg">Red Lips</p>
+                        <p class="text-sm text-gray-600">A bright, classic red that makes your lips pop.</p>
+                    </div>
+                     <!-- Sample Product 8 -->
+                     <div class="bg-white rounded-lg p-6 text-center shadow-lg">
+                        <img src="https://i.imgur.com/VFakVvy.jpeg" alt="Glamadea Doll Liptint" class="mx-auto rounded-lg mb-4">
+                        <p class="font-sm text-gray-600">A light pink tint for a delicate, doll-like finish.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Lipmatte Section -->
+            <div class="bg-yellow-50 section-bg-yellow rounded-xl p-8 shadow-md mb-8">
+                <h3 class="text-2xl font-semibold text-center mb-6">Lipmatte Collection</h3>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <!-- Sample Product 1 -->
+                    <div class="bg-white rounded-lg p-6 text-center shadow-lg">
+                        <img src="https://i.imgur.com/uFOInTi.jpeg" alt="Femme Lipmatte" class="mx-auto rounded-lg mb-4">
+                        <p class="font-semibold text-lg">Femme</p>
+                        <p class="text-sm text-gray-600">A powerful, elegant shade for the modern woman.</p>
+                    </div>
+                    <!-- Sample Product 2 -->
+                    <div class="bg-white rounded-lg p-6 text-center shadow-lg">
+                        <img src="https://i.imgur.com/phzM1gP.jpeg" alt="Slay Red Lipmatte" class="mx-auto rounded-lg mb-4">
+                        <p class="font-semibold text-lg">Slay Red</p>
+                        <p class="text-sm text-gray-600">A fierce, true red that commands attention.</p>
+                    </div>
+                    <!-- Sample Product 3 -->
+                    <div class="bg-white rounded-lg p-6 text-center shadow-lg">
+                        <img src="https://i.imgur.com/mBy0Nyn.jpeg" alt="Havana Lipmatte" class="mx-auto rounded-lg mb-4">
+                        <p class="font-semibold text-lg">Havana</p>
+                        <p class="text-sm text-gray-600">A warm, tropical shade reminiscent of Cuban sunsets.</p>
+                    </div>
+                    <!-- Sample Product 4 -->
+                    <div class="bg-white rounded-lg p-6 text-center shadow-lg">
+                        <img src="https://i.imgur.com/80Z2bIs.jpeg" alt="Summer Lipmatte" class="mx-auto rounded-lg mb-4">
+                        <p class="font-semibold text-lg">Summer</p>
+                        <p class="text-sm text-gray-600">A bright and vibrant color for sunny days.</p>
+                    </div>
+                     <!-- Sample Product 5 -->
+                     <div class="bg-white rounded-lg p-6 text-center shadow-lg">
+                        <img src="https://i.imgur.com/NBRxERT.jpeg" alt="Dolce Lipmatte" class="mx-auto rounded-lg mb-4">
+                        <p class="font-semibold text-lg">Dolce</p>
+                        <p class="text-sm text-gray-600">A sweet and sophisticated shade for a luxurious feel.</p>
+                    </div>
+                     <!-- Sample Product 6 -->
+                     <div class="bg-white rounded-lg p-6 text-center shadow-lg">
+                        <img src="https://i.imgur.com/FdnIUKE.jpeg" alt="Mona Lipmatte" class="mx-auto rounded-lg mb-4">
+                        <p class="font-semibold text-lg">Mona</p>
+                        <p class="text-sm text-gray-600">A timeless, artistic shade with a touch of mystery.</p>
+                    </div>
+                     <!-- Sample Product 7 -->
+                     <div class="bg-white rounded-lg p-6 text-center shadow-lg">
+                        <img src="https://i.imgur.com/Y6sqrCn.jpeg" alt="Wild Red Lipmatte" class="mx-auto rounded-lg mb-4">
+                        <p class="font-semibold text-lg">Wild Red</p>
+                        <p class="text-sm text-gray-600">An untamed, fiery red for a daring look.</p>
+                    </div>
+                     <!-- Sample Product 8 -->
+                     <div class="bg-white rounded-lg p-6 text-center shadow-lg">
+                        <img src="https://i.imgur.com/2DwOAmO.jpeg" alt="Kiss Nude Lipmatte" class="mx-auto rounded-lg mb-4">
+                        <p class="font-semibold text-lg">Kiss Nude</p>
+                        <p class="text-sm text-gray-600">A gentle, barely-there nude for a natural finish.</p>
+                    </div>
+                </div>
+            </div>
+             <!-- Lip Gloss Section -->
+             <div class="bg-yellow-50 section-bg-yellow rounded-xl p-8 shadow-md">
+                <h3 class="text-2xl font-semibold text-center mb-6">Lip Gloss Collection</h3>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <!-- Lip Gloss Product 1 -->
+                    <div class="bg-white rounded-lg p-6 text-center shadow-lg">
+                        <img src="https://i.imgur.com/7X4Zp6p.jpeg" alt="Crystal Red Lip Gloss" class="mx-auto rounded-lg mb-4">
+                        <p class="font-semibold text-lg">Crystal Red</p>
+                        <p class="text-sm text-gray-600">A vibrant red gloss with a stunning, high-shine finish.</p>
+                    </div>
+                    <!-- Lip Gloss Product 2 -->
+                    <div class="bg-white rounded-lg p-6 text-center shadow-lg">
+                        <img src="https://i.imgur.com/0Ya63uy.jpeg" alt="Cream Lip Gloss" class="mx-auto rounded-lg mb-4">
+                        <p class="font-semibold text-lg">Cream</p>
+                        <p class="text-sm text-gray-600">A smooth, creamy nude gloss for a soft, elegant look.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Customer Feedbacks Section -->
+        <section id="feedback" class="container mx-auto p-6 my-12 text-center">
+            <h2 class="text-3xl font-bold mb-8">What Our Customers Say</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Feedback 1 -->
+                <div class="bg-white rounded-xl p-6 shadow-lg">
+                    <p class="italic text-gray-700">"I absolutely love the Kanami lip tints! They feel so light and the color lasts all day. My new go-to!"</p>
+                    <p class="mt-4 font-semibold text-yellow-900">- Jessica S.</p>
+                </div>
+                <!-- Feedback 2 -->
+                <div class="bg-white rounded-xl p-6 shadow-lg">
+                    <p class="italic text-gray-700">"The lipmatte is incredibly smooth and doesn't dry out my lips. The shades are gorgeous and so pigmented!"</p>
+                    <p class="mt-4 font-semibold text-yellow-900">- Maria P.</p>
+                </div>
+                <!-- Feedback 3 -->
+                <div class="bg-white rounded-xl p-6 shadow-lg">
+                    <p class="italic text-gray-700">"I'm so impressed with the quality and the beautiful packaging. Kanami has quickly become my favorite lip brand."</p>
+                    <p class="mt-4 font-semibold text-yellow-900">- Alex T.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Business Hours, Email, and Location Section -->
+        <section id="contact" class="container mx-auto p-6 my-12">
+            <div class="bg-yellow-50 section-bg-yellow rounded-xl p-8 shadow-md text-center">
+                <h2 class="text-3xl font-bold mb-6">Contact & Visit Us</h2>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <!-- Business Hours -->
+                    <div>
+                        <h3 class="2xl font-semibold mb-2">Business Hours</h3>
+                        <p class="text-lg text-yellow-900">Monday - Friday: 8 AM - 10 PM</p>
+                        <p class="text-lg text-yellow-900">Saturday: 10 AM - 6 PM</p>
+                        <p class="text-lg text-yellow-900">Sunday: Closed</p>
+                    </div>
+
+                    <!-- Email -->
+                    <div>
+                        <h3 class="text-2xl font-semibold mb-2">Email Us</h3>
+                        <a href="mailto:businesslaine63@gmail.com" class="text-lg font-medium text-yellow-800 hover:underline">businesslaine63@gmail.com</a>
+                    </div>
+
+                    <!-- Location -->
+                    <div>
+                        <h3 class="text-2xl font-semibold mb-2">Our Location</h3>
+                        <p class="text-lg text-yellow-900">Borabod Daet Camarines Norte</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-yellow-950 text-white p-6 text-center">
+        <p>&copy; 2024 Kanami. All Rights Reserved.</p>
+    </footer>
+
+    <!-- JavaScript for Mobile Menu -->
+    <script>
+        document.getElementById('mobile-menu-button').addEventListener('click', function() {
+            const menu = document.getElementById('mobile-menu');
+            if (menu.classList.contains('hidden')) {
+                menu.classList.remove('hidden');
+                setTimeout(() => {
+                    menu.style.maxHeight = menu.scrollHeight + 'px';
+                }, 10);
+            } else {
+                menu.style.maxHeight = '0';
+                setTimeout(() => {
+                    menu.classList.add('hidden');
+                }, 300);
+            }
+        });
+    </script>
+</body>
+</html>
